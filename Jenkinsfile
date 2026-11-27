@@ -4,7 +4,11 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building..'
+                sh """
+                    echo 'Building...'
+                    echo "Hello World"
+                    
+                """
             }
         }
         stage('Test') {
