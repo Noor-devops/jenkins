@@ -1,5 +1,9 @@
 pipeline {
-    agent any
+    agent {
+        node {
+            label 'ROBOSHOP'
+        }
+    }
 
     stages {
         stage('Build') {
@@ -7,7 +11,7 @@ pipeline {
                 sh """
                     echo 'Building...'
                     echo "Hello World"
-                    
+
                 """
             }
         }
